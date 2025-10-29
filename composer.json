@@ -1,0 +1,22 @@
+{
+    "name": "gumphp/webman-duckdb",
+    "description": "A DuckDB based Eloquent model and Query builder for webman",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "GumPHP\\WebmanDuckDB\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "chen",
+            "email": "18814515@qq.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "webman/database": "^2",
+        "gumphp/laravel-duckdb": "^1"
+    }
+}
