@@ -1,12 +1,14 @@
 
-## laravel-duckdb for webman
-https://github.com/gumphp/laravel-duckdb
+# duckdb for webman
+
+## 安装 DuckDB PHP 扩展
+https://github.com/fnvoid64/php-duckdb
 
 ## 配置 `config/bootstrap.php`
 ```php
 return [
     // ...
-    app/bootstrap/DuckDB::class,
+    app\bootstrap\DuckDB::class,
 ];
 ```
 
@@ -21,3 +23,6 @@ return [
     ],
 ],
 ```
+
+## 更多说明：
+https://github.com/gumphp/laravel-duckdb
