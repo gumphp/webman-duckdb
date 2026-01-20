@@ -8,7 +8,7 @@ https://github.com/fnvoid64/php-duckdb
 ```php
 return [
     // ...
-    app\bootstrap\DuckDB::class,
+    GumPHP\WebmanDuckDB\DuckDB::class,
 ];
 ```
 
